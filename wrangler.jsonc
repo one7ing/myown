@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "myown",
+  "compatibility_date": "2026-07-06",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "新建文件夹 (4)"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
