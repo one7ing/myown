@@ -1,0 +1,366 @@
+/* ===== 全局基础 ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+    "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  background-color: #fefaf3;
+  color: #3d3027;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ===== 容器 ===== */
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+/* ===== 导航栏 ===== */
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.nav-home {
+  font-size: 15px;
+  color: #c96a3a;
+  font-weight: 600;
+  padding: 6px 14px;
+  border: 1.5px solid #c96a3a;
+  border-radius: 20px;
+  transition: all 0.2s;
+}
+
+.nav-home:hover {
+  background: #c96a3a;
+  color: #fff;
+}
+
+/* ===== Hero 区 ===== */
+.hero {
+  text-align: center;
+  padding: 50px 0 40px;
+}
+
+.hero-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f5d5b8, #e0a87a);
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  box-shadow: 0 4px 20px rgba(200, 130, 80, 0.25);
+}
+
+.hero-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #5a3e2b;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  color: #8c6e5a;
+  line-height: 1.7;
+}
+
+/* ===== 自我介绍区 ===== */
+.intro-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 28px;
+  margin-bottom: 36px;
+  box-shadow: 0 2px 16px rgba(180, 140, 100, 0.12);
+  border: 1px solid #f3e8dc;
+}
+
+.intro-card h2 {
+  font-size: 20px;
+  color: #5a3e2b;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.intro-card p {
+  font-size: 15px;
+  color: #6b5643;
+  margin-bottom: 12px;
+}
+
+.intro-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* ===== 导航卡片 ===== */
+.card-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.nav-card {
+  display: block;
+  background: #fff;
+  border-radius: 16px;
+  padding: 28px 28px;
+  box-shadow: 0 2px 16px rgba(180, 140, 100, 0.12);
+  border: 1.5px solid #f3e8dc;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.nav-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(180, 120, 60, 0.2);
+  border-color: #e0a87a;
+}
+
+.nav-card-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+}
+
+.nav-card-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #5a3e2b;
+  margin-bottom: 8px;
+}
+
+.nav-card-desc {
+  font-size: 14px;
+  color: #a08973;
+  line-height: 1.6;
+}
+
+.nav-card-arrow {
+  display: inline-block;
+  margin-top: 14px;
+  font-size: 14px;
+  color: #c96a3a;
+  font-weight: 600;
+}
+
+.nav-card:hover .nav-card-arrow {
+  text-decoration: underline;
+}
+
+/* ===== 详情页 Hero ===== */
+.detail-hero {
+  text-align: center;
+  padding: 30px 0 24px;
+}
+
+.detail-hero-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.detail-hero-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #5a3e2b;
+  margin-bottom: 8px;
+}
+
+.detail-hero-subtitle {
+  font-size: 15px;
+  color: #8c6e5a;
+}
+
+/* ===== 图片占位区 ===== */
+.image-placeholder {
+  background: linear-gradient(135deg, #fdf3e8, #f7e5d4);
+  border: 2px dashed #d4b896;
+  border-radius: 16px;
+  padding: 48px 20px;
+  text-align: center;
+  color: #b89570;
+  margin-bottom: 28px;
+  transition: all 0.2s;
+}
+
+.image-placeholder-icon {
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.image-placeholder-text {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.image-placeholder-hint {
+  font-size: 12px;
+  color: #c9a980;
+  margin-top: 6px;
+}
+
+/* ===== 图片实际展示 ===== */
+.image-show {
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 28px;
+  box-shadow: 0 4px 20px rgba(180, 140, 100, 0.18);
+}
+
+.image-show img {
+  width: 100%;
+  display: block;
+}
+
+/* ===== 图片网格（两列并排） ===== */
+.image-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.image-grid .image-show {
+  margin-bottom: 0;
+}
+
+@media (max-width: 500px) {
+  .image-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== 按钮 ===== */
+.btn {
+  display: inline-block;
+  padding: 14px 36px;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.25s;
+  cursor: pointer;
+  text-align: center;
+  border: none;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #e07b3c, #c96a3a);
+  color: #fff;
+  box-shadow: 0 4px 16px rgba(200, 120, 60, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(200, 120, 60, 0.45);
+}
+
+.btn-outline {
+  background: transparent;
+  color: #c96a3a;
+  border: 1.5px solid #c96a3a;
+}
+
+.btn-outline:hover {
+  background: #c96a3a;
+  color: #fff;
+}
+
+.btn-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+/* ===== 心得正文区 ===== */
+.content-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 28px;
+  box-shadow: 0 2px 16px rgba(180, 140, 100, 0.12);
+  border: 1px solid #f3e8dc;
+}
+
+.content-card h3 {
+  font-size: 18px;
+  color: #5a3e2b;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f3e8dc;
+}
+
+.content-card p {
+  font-size: 15px;
+  color: #6b5643;
+  margin-bottom: 16px;
+  line-height: 1.9;
+}
+
+.content-card p:last-child {
+  margin-bottom: 0;
+}
+
+.content-card .highlight {
+  color: #c96a3a;
+  font-weight: 600;
+}
+
+/* ===== 页脚 ===== */
+.footer {
+  text-align: center;
+  padding: 20px 0 0;
+  font-size: 13px;
+  color: #b8a088;
+}
+
+.footer a {
+  color: #c96a3a;
+}
+
+/* ===== 响应式 ===== */
+@media (max-width: 500px) {
+  .hero-title {
+    font-size: 23px;
+  }
+
+  .nav-card {
+    padding: 22px 20px;
+  }
+
+  .nav-card-title {
+    font-size: 19px;
+  }
+
+  .container {
+    padding: 20px 16px 40px;
+  }
+
+  .content-card {
+    padding: 24px 18px;
+  }
+
+  .btn {
+    padding: 12px 28px;
+    font-size: 15px;
+  }
+}
